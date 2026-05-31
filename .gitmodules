@@ -1,0 +1,3 @@
+[submodule "ghostty-config"]
+	path = ghostty-config
+	url = https://gist.github.com/b254f934aa9021f345ed71dd1470396e.git
