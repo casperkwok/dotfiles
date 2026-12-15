@@ -7,7 +7,8 @@
 | 目录 | 说明 |
 |------|------|
 | `vim/` | 终端 Vim 配置：`.vimrc` + 自定义 `kali` airline 主题 |
-| `zsh/` | oh-my-zsh 的 `kali` 主题 |
+| `zsh/` | `.zshrc` / `.zprofile` / `.zshenv` + oh-my-zsh 的 `kali` 主题 |
+| `rex/` | Rex 终端配置 `init.lua`（键位绑定） |
 | `ghostty-config/` | Ghostty 终端配置（submodule，源自 Gist） |
 
 ## vim
@@ -29,6 +30,17 @@ ln -sf "$PWD/vim/autoload/airline/themes/kali.vim" ~/.vim/autoload/airline/theme
 ## zsh
 
 ```sh
+ln -sf "$PWD/zsh/.zshrc" ~/.zshrc
+ln -sf "$PWD/zsh/.zprofile" ~/.zprofile
+ln -sf "$PWD/zsh/.zshenv" ~/.zshenv
 ln -sf "$PWD/zsh/kali.zsh-theme" ~/.oh-my-zsh/custom/themes/kali.zsh-theme
-# 在 ~/.zshrc 设置 ZSH_THEME="kali"
+```
+
+本机密钥放 `~/.zsh_secrets`（chmod 600，不入库），`.zshrc` 末尾按存在性 source。
+
+## rex
+
+```sh
+ln -sf "$PWD/rex/init.lua" ~/.config/rex/init.lua
+rex config check   # 验证
 ```

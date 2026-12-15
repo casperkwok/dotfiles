@@ -1,0 +1,7 @@
+rex.bind("shift+cmd+left", "client.tab.previous")
+rex.bind("shift+cmd+right", "client.tab.next")
+rex.bind("cmd+0", "client.font.reset")
+rex.bind("shift+cmd+e", "pane.balance")
+rex.bind("shift+cmd+f", "pane.zoom")
+rex.bind("shift+cmd+,", "client.config.reload")
+rex.bind("shift+enter", "pane.send_key", { key = "ctrl+j" })
